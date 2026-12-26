@@ -4,7 +4,7 @@ A small static follow-gate site for [@Cerevia_](https://x.com/Cerevia_) on X, ho
 
 Live: https://nepalgunji.github.io/cerevia-drops/
 
-Each offer lives at its own path, e.g. https://nepalgunji.github.io/cerevia-drops/gemini-pro/
+Each offer lives at its own path, e.g. https://nepalgunji.github.io/cerevia-drops/adobe-express-airtel/
 
 ## How it works
 
@@ -18,19 +18,19 @@ The site uses its own Cerevia branding. It is not affiliated with any company wh
 
 ## Offers
 
-> The current `gemini-pro` entry is a safe placeholder example. The real offer list will be filled in from verified official offers.
+> Every offer links to the official company or telecom page and was checked on 26 Dec 2026. Re-check eligibility, price and end dates before sharing.
 
 All offers are defined in **`offers.js`**:
 
 ```js
 window.CEREVIA_OFFERS = [
   {
-    slug: "gemini-pro",                                  // URL path: /gemini-pro/
-    title: "Gemini Pro",                                 // used in the page title and on step 3
-    headline: "unlock Gemini Pro.",                      // big heading on the page
-    company: "Google",                                   // "Offer is run by <company>."
-    officialUrl: "https://gemini.google/subscriptions/", // the company's OFFICIAL page only (https)
-    note: "Plans, pricing and eligibility vary by country and account."
+    slug: "adobe-express-airtel",                  // URL path: /adobe-express-airtel/
+    title: "Adobe Express Premium, 12 months",      // used in the page title and on step 3
+    headline: "unlock Adobe Express Premium.",      // big heading on the page
+    company: "Airtel x Adobe",                      // "Offer is run by <company>."
+    officialUrl: "https://www.airtel.in/adobeexpress/", // the OFFICIAL page only (https)
+    note: "For active Airtel users in India. Activate by 28 Jan 2027."
   }
 ];
 ```
